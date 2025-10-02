@@ -1,0 +1,142 @@
+{
+  "info": {
+    "title": "Prompt & Context Engineering Quiz",
+    "documentTitle": "AI Prompting & Context Quiz",
+    "description": "Test your understanding of prompt engineering, context engineering, and Chain of Thought techniques."
+  },
+  "items": [
+    {
+      "title": "What is the primary goal of prompt engineering?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "To provide the AI with external tools and databases"},
+              {"value": "To craft the instructions that guide the AI’s behavior"},
+              {"value": "To store long-term user preferences"},
+              {"value": "To maintain multi-step state in AI tasks"}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "To craft the instructions that guide the AI’s behavior"
+    },
+    {
+      "title": "Which of the following best describes context engineering?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "Writing a concise question for the AI"},
+              {"value": "Providing the AI with all necessary resources and environment to perform a task"},
+              {"value": "Assigning a role to the AI"},
+              {"value": "Using chain-of-thought reasoning"}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "Providing the AI with all necessary resources and environment to perform a task"
+    },
+    {
+      "title": "What is Chain of Thought (CoT) prompting used for?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "For giving the AI tools to act autonomously"},
+              {"value": "For asking the AI to show step-by-step reasoning"},
+              {"value": "For storing user preferences in a database"},
+              {"value": "For defining the AI’s persona"}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "For asking the AI to show step-by-step reasoning"
+    },
+    {
+      "title": "Which of these is an example of role assignment in prompt engineering?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "You are a senior Python developer reviewing code for security vulnerabilities."},
+              {"value": "Book me a hotel near the conference venue."},
+              {"value": "Retrieve the latest company travel policy from the database."},
+              {"value": "Store this user preference in memory."}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "You are a senior Python developer reviewing code for security vulnerabilities."
+    },
+    {
+      "title": "Which component is NOT part of context engineering?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "Memory management"},
+              {"value": "State tracking for multi-step tasks"},
+              {"value": "Chain-of-thought reasoning in prompts"},
+              {"value": "Tool integration and RAG retrieval"}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "Chain-of-thought reasoning in prompts"
+    },
+    {
+      "title": "What does RAG (Retrieval-Augmented Generation) do in context engineering?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "Limits AI responses to a certain word count"},
+              {"value": "Fetches relevant information from documents and databases for the AI"},
+              {"value": "Assigns a role to the AI model"},
+              {"value": "Forces the AI to show step-by-step reasoning"}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "Fetches relevant information from documents and databases for the AI"
+    },
+    {
+      "title": "Using CoT reasoning, what is the result of (13 × 17) + (12 × 11)?",
+      "questionItem": {
+        "question": {
+          "required": true,
+          "choiceQuestion": {
+            "type": "RADIO",
+            "options": [
+              {"value": "341"},
+              {"value": "353"},
+              {"value": "361"},
+              {"value": "367"}
+            ],
+            "shuffle": true
+          }
+        }
+      },
+      "correctAnswer": "353"
+    }
+  ]
+}
